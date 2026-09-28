@@ -10,3 +10,6 @@ frontend/dist/
 frontend/.env
 
 evolution-vps/.env
+
+# Workspace do editor
+*.code-workspace
